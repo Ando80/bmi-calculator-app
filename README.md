@@ -1,73 +1,49 @@
-# React + TypeScript + Vite
+#  Calculateur d'Indice de Masse Corporelle (IMC)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Une application web moderne et responsive pour calculer votre IMC (Indice de Masse Corporelle), développée avec **Vite**, **React.js** et **TypeScript (TSX)**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Stack Technique
 
-## React Compiler
+| Technologie | Description |
+| :--- | :--- |
+| **Framework** | React.js |
+| **Langage** | TypeScript (TSX) |
+| **Styling** | Tailwind CSS |
+| **Build Tool** | Vite |
+| **Architecture** | Atomic Design (Atomes, Molécules, Organismes) |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Fonctionnalités Clés
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* Calcul d'IMC en temps réel (selon la hauteur, le poids et l'âge).
+* Design **responsive** et conforme à la maquette spécifiée.
+* Composants robustes développés en **TSX**.
+* Composant **Slider** personnalisé pour une sélection fluide de la taille.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Démarrage Rapide
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Suivez ces étapes pour installer et lancer l'application sur votre machine locale.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Prérequis
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Assurez-vous d'avoir **Node.js** (version 18 ou supérieure) et **npm** (ou **yarn**) installés.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 1. Cloner et Installer
+
+```bash
+# Clonez le dépôt
+git clone [URL_DE_VOTRE_DEPOT]
+
+# Naviguez dans le répertoire du projet
+cd nom-du-votre-projet
+
+# Installez les dépendances
+npm install
+
+#Démarrez le serveur
+npm run dev
